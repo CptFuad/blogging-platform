@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title_block %} Sign Up {%endblock%}
+
+{% block body_block %}
+
+{% if registered %}
+
+<div class="alert alert-success"> Create account successfully <a href="{% url 'app_login:login_page' %}"> Login </a></div>
+
+{% else %}
+<form  method="POST">
+<h2> Create Account Here </h2>
+    {{form.as_p}}
+
+    {% csrf_token %}
+
+ <button type='submit'class="btn btn-success btn-sm" >Create Account </button>
+
+ <br>
+ <p> Already have account <a href="{% url 'app_login:login_page' %}"> Login here </a> </p> 
+
+ {% endif %}
+
+</form>
+
+
+
+{%endblock%}

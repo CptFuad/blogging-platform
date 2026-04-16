@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title_block %} Change Profile {% endblock %}
+
+{% block body_block %}
+ <h2> Change or Update Profile </h2>
+ <br>
+<form method="POST">
+ {{form.as_p}}
+ {% csrf_token %}
+
+ <button type="submit" class="btn btn-waring btn-sm">  </button>
+</form>
+
+{% endblock %}

@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title_block %} Login {% endblock %}
+
+{% block body_block %}
+<h2> Login </h2>
+<form method='POST'>
+    {{form.as_p}}
+    {% csrf_token %}
+
+    <button class="btn btn-primary btn-sm"> Submit </button>
+
+</form>
+
+{% endblock %}
